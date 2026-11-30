@@ -7,7 +7,7 @@ nav: true
 nav_order: 2
 ---
 
-This page highlights selected research software accompanying my work in causal inference, semiparametric statistics, and calibrated machine learning. Each package is tied to a methodological paper and is intended to make the underlying ideas easier to inspect, reproduce, and use.
+This page highlights selected research software accompanying my work in causal inference, semiparametric statistics, and calibrated machine learning.
 
 <div class="software-list">
   <section class="software-item">
